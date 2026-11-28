@@ -1,0 +1,17 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# React site (web/dist is kept: it is the built site, so users need no Node.js)
+web/node_modules/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store

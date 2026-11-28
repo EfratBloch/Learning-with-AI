@@ -1,0 +1,9 @@
+langgraph
+langchain
+langchain-google-genai
+langsmith
+python-dotenv
+pytest
+python-bidi
+fastapi
+uvicorn
